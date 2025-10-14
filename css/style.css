@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(162, 0, 255);
+    background-color: rgb(25, 0, 255);
 }
 
 .paragrafo{
@@ -10,4 +10,10 @@ body {
 
 #p1{
     height: 200px;
+}
+
+.subtitulo{
+    background-color: white;
+    padding: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
